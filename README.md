@@ -22,7 +22,7 @@ Desarrollé un script en Python que simula el ciclo completo de un Analista de D
 ## 📊 Visualización de Resultados
 El script genera gráficos para entender la distribución del inventario y el impacto de Facturación de un vistazo:
 
-![alt text](image-1.png)
+![Gráfico de Pareto](grafico_pareto.png)
 
 > **Insight Clave:** Como se ve en el gráfico, un pequeño grupo de productos (Clase A) es responsable de la gran mayoría de la facturación, validando la Ley de Pareto.
 
@@ -34,4 +34,5 @@ El script genera gráficos para entender la distribución del inventario y el im
 
 ### Instalación
 ```bash
+
 pip install -r requirements.txt
